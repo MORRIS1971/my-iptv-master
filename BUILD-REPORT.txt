@@ -2,14 +2,14 @@ MY IPTV MASTER — BUILD REPORT v3.3 HYBRID
 
 RINGKASAN KATEGORI M3U:
 01 TV MALAYSIA: 4 saluran
-02 LEARNING CHANNELS: 210 saluran
-03 DISCOVERY CHANNELS: 270 saluran
-04 NEWS: 1163 saluran
+02 LEARNING CHANNELS: 211 saluran
+03 DISCOVERY CHANNELS: 262 saluran
+04 NEWS: 1162 saluran
 05 OTHER / UNCLASSIFIED: 1936 saluran
-06 SPORTS: 558 saluran
-07 MOVIES: 812 saluran
+06 SPORTS: 543 saluran
+07 MOVIES: 784 saluran
 
-Jumlah saluran M3U: 4953
+Jumlah saluran M3U: 4902
 Entri pendua ditolak: 77
 URL tidak sah/ditolak: 0
 Entri bukan Malaysia ditolak daripada kategori TV Malaysia: 2
@@ -31,12 +31,12 @@ ENTRI DITOLAK DARIPADA KATEGORI TV MALAYSIA:
 
 SUMBER DAN JUMLAH:
 IPTV-ORG Malaysia (verified): 4
-IPTV-ORG Education: 208
-IPTV-ORG Documentary: 244
-IPTV-ORG Science: 16
-IPTV-ORG News: 1063
-IPTV-ORG Sports: 527
-IPTV-ORG Movies: 761
+IPTV-ORG Education: 209
+IPTV-ORG Documentary: 237
+IPTV-ORG Science: 15
+IPTV-ORG News: 1062
+IPTV-ORG Sports: 512
+IPTV-ORG Movies: 733
 Free-TV News: 100
 Free-TV Sports: 31
 Free-TV Movies: 51
