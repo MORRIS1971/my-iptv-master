@@ -7,9 +7,9 @@ RINGKASAN KATEGORI M3U:
 04 NEWS: 1164 saluran
 05 OTHER / UNCLASSIFIED: 1936 saluran
 06 SPORTS: 534 saluran
-07 MOVIES: 784 saluran
+07 MOVIES: 781 saluran
 
-Jumlah saluran M3U: 4893
+Jumlah saluran M3U: 4890
 Entri pendua ditolak: 77
 URL tidak sah/ditolak: 0
 Entri bukan Malaysia ditolak daripada kategori TV Malaysia: 2
@@ -36,7 +36,7 @@ IPTV-ORG Documentary: 233
 IPTV-ORG Science: 15
 IPTV-ORG News: 1064
 IPTV-ORG Sports: 503
-IPTV-ORG Movies: 733
+IPTV-ORG Movies: 730
 Free-TV News: 100
 Free-TV Sports: 31
 Free-TV Movies: 51
