@@ -2,19 +2,19 @@ MY IPTV MASTER — BUILD REPORT v3.3 HYBRID
 
 RINGKASAN KATEGORI M3U:
 01 TV MALAYSIA: 4 saluran
-02 LEARNING CHANNELS: 211 saluran
-03 DISCOVERY CHANNELS: 261 saluran
-04 NEWS: 1174 saluran
-05 OTHER / UNCLASSIFIED: 1936 saluran
-06 SPORTS: 567 saluran
-07 MOVIES: 824 saluran
+02 LEARNING CHANNELS: 212 saluran
+03 DISCOVERY CHANNELS: 267 saluran
+04 NEWS: 1175 saluran
+05 OTHER / UNCLASSIFIED: 1943 saluran
+06 SPORTS: 566 saluran
+07 MOVIES: 823 saluran
 
-Jumlah saluran M3U: 4977
-Entri pendua ditolak: 77
+Jumlah saluran M3U: 4990
+Entri pendua ditolak: 83
 URL tidak sah/ditolak: 0
 Entri bukan Malaysia ditolak daripada kategori TV Malaysia: 2
-Entri Free-TV tidak dapat diklasifikasikan (sebelum deduplikasi): 1977
-Entri OTHER / UNCLASSIFIED berjaya ditambah: 1936
+Entri Free-TV tidak dapat diklasifikasikan (sebelum deduplikasi): 1990
+Entri OTHER / UNCLASSIFIED berjaya ditambah: 1943
 
 SENARAI TV MALAYSIA YANG DISAHKAN:
 - Berita RTM (1080p)
@@ -31,18 +31,18 @@ ENTRI DITOLAK DARIPADA KATEGORI TV MALAYSIA:
 
 SUMBER DAN JUMLAH:
 IPTV-ORG Malaysia (verified): 4
-IPTV-ORG Education: 209
-IPTV-ORG Documentary: 235
-IPTV-ORG Science: 16
-IPTV-ORG News: 1074
-IPTV-ORG Sports: 536
-IPTV-ORG Movies: 773
+IPTV-ORG Education: 210
+IPTV-ORG Documentary: 239
+IPTV-ORG Science: 18
+IPTV-ORG News: 1075
+IPTV-ORG Sports: 535
+IPTV-ORG Movies: 772
 Free-TV News: 100
 Free-TV Sports: 31
 Free-TV Movies: 51
 Free-TV Learning: 2
 Free-TV Discovery: 10
-Free-TV Other/Unclassified: 1936
+Free-TV Other/Unclassified: 1943
 
 PLATFORM RASMI MALAYSIA (PAUTAN WEB/APLIKASI, BUKAN M3U):
 - RTMKlik: https://rtmklik.rtm.gov.my/
