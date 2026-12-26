@@ -4,13 +4,13 @@ RINGKASAN KATEGORI M3U:
 01 TV MALAYSIA: 4 saluran
 02 LEARNING CHANNELS: 210 saluran
 03 DISCOVERY CHANNELS: 259 saluran
-04 NEWS: 1174 saluran
+04 NEWS: 1178 saluran
 05 OTHER / UNCLASSIFIED: 1943 saluran
 06 SPORTS: 575 saluran
-07 MOVIES: 818 saluran
+07 MOVIES: 819 saluran
 
-Jumlah saluran M3U: 4983
-Entri pendua ditolak: 84
+Jumlah saluran M3U: 4988
+Entri pendua ditolak: 85
 URL tidak sah/ditolak: 0
 Entri bukan Malaysia ditolak daripada kategori TV Malaysia: 2
 Entri Free-TV tidak dapat diklasifikasikan (sebelum deduplikasi): 1990
@@ -34,9 +34,9 @@ IPTV-ORG Malaysia (verified): 4
 IPTV-ORG Education: 208
 IPTV-ORG Documentary: 232
 IPTV-ORG Science: 17
-IPTV-ORG News: 1074
+IPTV-ORG News: 1078
 IPTV-ORG Sports: 544
-IPTV-ORG Movies: 767
+IPTV-ORG Movies: 768
 Free-TV News: 100
 Free-TV Sports: 31
 Free-TV Movies: 51
